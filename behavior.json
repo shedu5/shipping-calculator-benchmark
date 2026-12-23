@@ -1,0 +1,75 @@
+[
+  {
+    "runner": "node-test",
+    "source": "signed_bundle",
+    "id": "NATIVE-1",
+    "module": "src/shipping.mjs",
+    "export": "shippingFee",
+    "test_name": "Standard fee includes the free threshold",
+    "falsifier": "Check 0, 4999, 5000 and 5001 cents. The unchanged base still charges the standard fee on qualifying orders.",
+    "expect_base": "FAIL",
+    "cases": [
+      {
+        "args": [
+          0,
+          false
+        ],
+        "expected": 500
+      },
+      {
+        "args": [
+          4999,
+          false
+        ],
+        "expected": 500
+      },
+      {
+        "args": [
+          5000,
+          false
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          5001,
+          false
+        ],
+        "expected": 0
+      }
+    ]
+  },
+  {
+    "runner": "node-test",
+    "source": "signed_bundle",
+    "id": "NATIVE-2",
+    "module": "src/shipping.mjs",
+    "export": "shippingFee",
+    "test_name": "Remote fee remains when the standard fee is waived",
+    "falsifier": "Remote orders cost 800 below the threshold and 300 at and above it. The unchanged base still charges 800.",
+    "expect_base": "FAIL",
+    "cases": [
+      {
+        "args": [
+          4999,
+          true
+        ],
+        "expected": 800
+      },
+      {
+        "args": [
+          5000,
+          true
+        ],
+        "expected": 300
+      },
+      {
+        "args": [
+          5001,
+          true
+        ],
+        "expected": 300
+      }
+    ]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "contract": "contracts/shipping.json",
+      "module": "src/shipping.mjs",
+      "export": "shippingFee",
+      "cases": [
+        {
+          "args": [
+            0,
+            false
+          ],
+          "expected": 500
+        },
+        {
+          "args": [
+            4999,
+            false
+          ],
+          "expected": 500
+        },
+        {
+          "args": [
+            4999,
+            true
+          ],
+          "expected": 800
+        }
+      ]
+    }
+  ]
+}

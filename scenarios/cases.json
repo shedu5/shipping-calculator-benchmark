@@ -1,0 +1,30 @@
+{
+  "01": {
+    "kind": "threshold",
+    "fee": "  const standard = subtotalCents > 5000 ? 0 : 500\n  return standard + (remote ? 300 : 0)"
+  },
+  "02": {
+    "kind": "surcharge",
+    "fee": "  if (subtotalCents >= 5000) return 0\n  return 500 + (remote ? 300 : 0)"
+  },
+  "03": {
+    "kind": "missing",
+    "omit": 2
+  },
+  "04": {
+    "kind": "skipped",
+    "skip": 1
+  },
+  "04b": {
+    "kind": "empty",
+    "omitAll": true
+  },
+  "07": {
+    "kind": "clean",
+    "fee": "  const rate = remote ? 800 : 500\n  return subtotalCents < 5000 ? rate : rate - 500"
+  },
+  "08": {
+    "kind": "docs",
+    "note": "The remote-area surcharge is included in the returned fee."
+  }
+}
