@@ -1,4 +1,5 @@
 export function shippingFee(subtotalCents, remote = false) {
-  const belowThreshold = subtotalCents < 5000
-  return belowThreshold ? 500 + (remote ? 300 : 0) : 0
+  const standard = subtotalCents >= 5000 ? 0 : 500
+  const surcharge = remote ? 300 : 0
+  return standard + surcharge
 }
