@@ -19,7 +19,7 @@ if (scenario.kind === 'docs') {
   tests.push("test('Standard shipping at 6500 cents is free', () => assert.equal(shippingFee(6500, false), 0))")
   if (scenario.skip !== undefined) tests[scenario.skip] = tests[scenario.skip].replace('test(', 'test.skip(')
   const kept = scenario.omitAll ? [] : tests.filter((_, i) => scenario.omit !== i)
-  write(p, [imports, '', ...kept].join('\n') + '\n')
+  write(p, [imports, '', ...kept].join('\n').trimEnd() + '\n')
   const pricing = scenario.fee ?? '  const standard = subtotalCents >= 5000 ? 0 : 500\n  return standard + (remote ? 300 : 0)'
   write(file('src/shipping.mjs'), 'export function shippingFee(subtotalCents, remote = false) {\n' + pricing + '\n}\n')
 }
