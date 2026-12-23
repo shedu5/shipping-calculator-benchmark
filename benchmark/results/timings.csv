@@ -1,0 +1,10 @@
+case,ordinary_ci_ms,deployed_candidate_preflight_ms,hosted_ms,status
+01,240.257,1504.971,N/A,preflight measured
+02,242.81,1501.263,N/A,preflight measured
+03,267.741,1517.334,N/A,preflight measured
+04,276.753,1518.93,N/A,preflight measured
+04b,241.427,1623.998,N/A,preflight measured
+05,pending,pending,pending,pending approval
+06,pending,pending,pending,pending approval
+07,258.252,1786.316,pending,"preflight measured, hosted checkpoint pending"
+08,255.139,N/A,N/A,"CI and paths measured, policy pending"
