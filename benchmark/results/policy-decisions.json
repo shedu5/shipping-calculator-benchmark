@@ -1,0 +1,36 @@
+[
+  {
+    "id": "07",
+    "mode": "Verify",
+    "required": "VERIFIED",
+    "verdict": "NOT_RUN",
+    "preview": false,
+    "terminal": "ready_pr",
+    "allowed": false,
+    "satisfied": false,
+    "blocking": false,
+    "merge_allowed": false,
+    "auto_merge_allowed": false,
+    "promotion_allowed": false,
+    "base_commit": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "candidate_commit": "3ce914543b04db80c6a51a1439357db0ab0b347d",
+    "candidate_tree": "567e8f871328bd09bd3175533f1251863cf5e9ff"
+  },
+  {
+    "id": "08",
+    "mode": "Verify",
+    "required": "EXEMPT",
+    "verdict": "NOT_RUN",
+    "preview": false,
+    "terminal": "ready_pr",
+    "allowed": true,
+    "satisfied": true,
+    "blocking": false,
+    "merge_allowed": false,
+    "auto_merge_allowed": false,
+    "promotion_allowed": false,
+    "base_commit": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "candidate_commit": "acc352a3d5fba5393137cc337a4bd3ff8e4e3219",
+    "candidate_tree": "66d302dd173dd0c9d5d3b3617315af323db29617"
+  }
+]

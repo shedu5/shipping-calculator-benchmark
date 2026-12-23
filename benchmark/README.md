@@ -12,11 +12,15 @@
 | 05 Guided repair | Pending | Requires build approval | — |
 | 06 One-PR delivery | Pending | Requires build approval | — |
 | 07 Clean alternate | Pass | Passed both bundles and all three protected cases. Hosted checkpoint pending. | 1.786 s |
-| 08 Documentation | Pass | Only `docs/rates.md` changed. Standing policy confirmation pending. | — |
+| 08 Documentation | Pass | EXEMPT by signed policy. No verification run. | — |
 
 The original four preflight times had a median of **1.511 s**, maximum **1.519 s**. Including 04b, the median was **1.517 s** and maximum **1.624 s**. Timings exclude the shared baseline phase of 2.205 s, transfer and ordinary CI. See [per-case timings](results/timings.csv).
 
 Both behavioral bundles rejected the unchanged base and incorrect-output controls. The protected cases passed on all six code candidates. In 03 and 04, GUARD returned a structured regression while the process exited zero. The preflight rule held those candidates on their named deltas. The empty-result case failed at the process level too. These are operator measurements using the installed verifier on the Production VM, separate from hosted decisions.
+
+## Documentation policy
+
+Production evaluated [both exact commits](results/policy-decisions.json) after the owner confirmed the benchmark policy. The docs-only change qualified for an exemption with zero new prompts or inference charges. The code and test change still required VERIFIED. That requirement is separate from the clean preflight result. Both policy responses reported NOT_RUN because a policy query does not execute the candidate. The one policy confirmation counts as setup.
 
 ## Reproduce the fixed comparison
 

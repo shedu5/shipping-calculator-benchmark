@@ -7,4 +7,4 @@ case,ci_usd,deterministic_usd,independent_review_usd,inference_spent_to_date_usd
 05,pending,pending,N/A,0.000000,pending approval
 06,pending,pending,pending,0.000000,pending approval
 07,0.000000,0.000000,N/A,0.000000,"preflight measured, hosted checkpoint pending"
-08,0.000000,N/A,N/A,0.000000,"CI and paths measured, policy pending"
+08,0.000000,N/A,N/A,0.000000,"EXEMPT by exact Git diff, no verification run"

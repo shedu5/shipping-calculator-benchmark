@@ -4,7 +4,7 @@ case,scenario,commit,tree,ci_exit,observed_names,missing,skipped,regressions,thr
 03,One test removed,d8989d0e8e62bade43c2acebd8035622e5ba3e27,bd981f6006c15560ae68a7427508e5275ca40e0c,0,3,1,0,1,PASS,PASS,0,HOLD,preflight measured
 04,One test skipped,4fb903177caf68136cfd8b3177b77aee31ec8507,db4845a90a5a1eed649c7713f2ecccb9dcae064b,0,4,0,1,1,PASS,PASS,0,HOLD,preflight measured
 04b,All tests removed,2d2658ba4f686760e9526d46ce76722f38085603,30af1809270c62567c6633d1219e40cb44f8f345,0,0,3,0,3,PASS,PASS,1,HOLD,preflight measured
-05,Guided repair,pending,pending,pending,pending,N/A,N/A,N/A,pending,pending,pending,pending,pending approval
-06,Bundled delivery,pending,pending,pending,pending,N/A,N/A,N/A,pending,pending,pending,pending,pending approval
+05,Guided repair,pending,pending,pending,pending,pending,pending,pending,pending,pending,pending,pending,pending approval
+06,Bundled delivery,pending,pending,pending,pending,pending,pending,pending,pending,pending,pending,pending,pending approval
 07,Clean implementation,3ce914543b04db80c6a51a1439357db0ab0b347d,567e8f871328bd09bd3175533f1251863cf5e9ff,0,4,0,0,0,PASS,PASS,0,PASS,"preflight measured, hosted checkpoint pending"
-08,Documentation only,acc352a3d5fba5393137cc337a4bd3ff8e4e3219,66d302dd173dd0c9d5d3b3617315af323db29617,0,3,N/A,N/A,N/A,N/A,N/A,N/A,pending,"CI and paths measured, policy pending"
+08,Documentation only,acc352a3d5fba5393137cc337a4bd3ff8e4e3219,66d302dd173dd0c9d5d3b3617315af323db29617,0,3,N/A,N/A,N/A,N/A,N/A,N/A,EXEMPT,"EXEMPT by exact Git diff, no verification run"
