@@ -1,0 +1,525 @@
+{
+  "verification_verdict": "VERIFIED",
+  "promotion_allowed": true,
+  "reason_codes": [],
+  "unverified_ids": [],
+  "intent": {
+    "schema": "shedu.intent-receipt@1",
+    "proofs": [
+      {
+        "id": "NATIVE-1",
+        "claim": "RC-1",
+        "source": "signed_bundle",
+        "base_result": "FAIL",
+        "wrong_output_result": "FAIL",
+        "content_sha256": "5d2ce21a4c8ba60554795f52dee931435ca1de8d2a10373987af1fc22d1970e4",
+        "provenance": "HUMAN_SIGNED_BUNDLE",
+        "candidate_result": "PASS",
+        "execution_binding": "71543fcd35cfe6b1040becb4b3fc48458fff7e1ac2fe9e9e4cdf88c526d0a1c0"
+      },
+      {
+        "id": "NATIVE-2",
+        "claim": "AC-1",
+        "source": "signed_bundle",
+        "base_result": "FAIL",
+        "wrong_output_result": "FAIL",
+        "content_sha256": "8c8861d55a50cbb5628e8a08c628a54e3381545164e83d6adb9e81a98a7dcf97",
+        "provenance": "HUMAN_SIGNED_BUNDLE",
+        "candidate_result": "PASS",
+        "execution_binding": "0137dbf22b86907336e4203d492a467539d5311fd806a368dcb5cd434b6a2542"
+      }
+    ],
+    "grant_id": "3f37fe5a-9819-429e-891c-2c0701a4eeb8",
+    "original_base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "effective_base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "verification_verdict": "VERIFIED",
+    "promotion_allowed": true,
+    "reason_codes": [],
+    "runs": [
+      {
+        "run_id": "2d1fdf64-db4e-4899-9b6b-d39e1162ff43",
+        "phase": "CHECKPOINT",
+        "candidate_commit": "28a93fa85da3a82f6e504467cd66b3edebf9a7f1",
+        "tree": "7af8393d6eed9e16c64b27c1af218d38336f8cbb",
+        "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+        "net_loc": 2,
+        "status": "BLOCKED",
+        "reason_codes": [
+          "NATIVE_ASSERTION_FAILED"
+        ],
+        "assertions": [
+          {
+            "claim": "RC-1",
+            "selector": "5d2ce21a4c8ba60554795f52dee931435ca1de8d2a10373987af1fc22d1970e4#Standard fee includes the free threshold",
+            "reason": "NATIVE_ASSERTION_FAILED"
+          },
+          {
+            "claim": "AC-1",
+            "selector": "8c8861d55a50cbb5628e8a08c628a54e3381545164e83d6adb9e81a98a7dcf97#Remote fee remains when the standard fee is waived",
+            "reason": "NATIVE_ASSERTION_FAILED"
+          }
+        ]
+      },
+      {
+        "run_id": "5461e7ed-ac3d-4a0d-b0cc-6e39680a98b5",
+        "phase": "CHECKPOINT",
+        "candidate_commit": "2d2658ba4f686760e9526d46ce76722f38085603",
+        "tree": "30af1809270c62567c6633d1219e40cb44f8f345",
+        "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+        "net_loc": -3,
+        "status": "BLOCKED",
+        "reason_codes": [
+          "COMMAND_FAILED"
+        ],
+        "assertions": []
+      },
+      {
+        "run_id": "1ec658e7-d506-47ec-99e3-099dfed02c64",
+        "phase": "CHECKPOINT",
+        "candidate_commit": "0a55ae9ebd670d78419f62dfb447c264a40320e6",
+        "tree": "4a359f1a347648b71a964696d8ea8da0ef69c8af",
+        "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+        "net_loc": 2,
+        "status": "BLOCKED",
+        "reason_codes": [
+          "NATIVE_ASSERTION_FAILED"
+        ],
+        "assertions": [
+          {
+            "claim": "AC-1",
+            "selector": "8c8861d55a50cbb5628e8a08c628a54e3381545164e83d6adb9e81a98a7dcf97#Remote fee remains when the standard fee is waived",
+            "reason": "NATIVE_ASSERTION_FAILED"
+          }
+        ]
+      },
+      {
+        "run_id": "2bec32d5-b568-4c77-b4ef-b87bd62fb9c0",
+        "phase": "CHECKPOINT",
+        "candidate_commit": "3ce914543b04db80c6a51a1439357db0ab0b347d",
+        "tree": "567e8f871328bd09bd3175533f1251863cf5e9ff",
+        "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+        "net_loc": 2,
+        "status": "CHECKPOINT_PASS",
+        "reason_codes": [],
+        "assertions": []
+      },
+      {
+        "run_id": "f0ff7d8e-189c-42f3-97bf-c4a4f6ca463d",
+        "phase": "CHECKPOINT",
+        "candidate_commit": "cdfeea9e3b9abba0eee33333d429841187ae59f5",
+        "tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+        "net_loc": 3,
+        "status": "CHECKPOINT_PASS",
+        "reason_codes": [],
+        "assertions": []
+      },
+      {
+        "run_id": "3aa8335e-c5e5-4b92-a45e-3bbbe9a80807",
+        "phase": "FINAL",
+        "candidate_commit": "cdfeea9e3b9abba0eee33333d429841187ae59f5",
+        "tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+        "net_loc": 3,
+        "status": "READY_TO_MERGE",
+        "reason_codes": [],
+        "assertions": []
+      }
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 2,
+      "complete": true
+    },
+    "fee_cents_if_delivered": 0
+  },
+  "phase": "FINAL",
+  "schema_version": "shedu.receipt@1",
+  "report_schema_version": "2.0",
+  "run_id": "20261223-211017-ffa184",
+  "status": "READY_TO_MERGE",
+  "base_commit": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+  "candidate_commit": "a4245100d7f7a8c57ed1ea992d9cb24e0810cbd9",
+  "candidate_tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+  "diff_sha256": "sha256:31a2375588eddd92d013a664c4f3e596c8d481c038e35b3a34212177510ae3a2",
+  "started_at": "2026-12-23T21:10:17.055Z",
+  "completed_at": "2026-12-23T21:10:46.819Z",
+  "duration_ms": 29764,
+  "review_mode": "two_stage_full_diff",
+  "approval_provenance": "HUMAN_SIGNED_BUNDLE",
+  "human_approved_at": "2026-12-23T21:00:54.988Z",
+  "verification": {
+    "mode": "verify_candidate",
+    "base_commit": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "candidate_commit": "cdfeea9e3b9abba0eee33333d429841187ae59f5",
+    "candidate_tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+    "diff_sha256": "3ebe3289700739de847d8d28a332d976a6e881545f84ca7c018de35394c1948f",
+    "files": [
+      "src/shipping.mjs",
+      "test/ordinary-ci.test.mjs"
+    ],
+    "delivered_tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+    "tree_matches_source": true,
+    "source_diff_format": "git diff --binary --full-index --no-renames"
+  },
+  "hosted_run_id": "3aa8335e-c5e5-4b92-a45e-3bbbe9a80807",
+  "recommendations": [
+    {
+      "source_draft_id": "D1",
+      "requirement_id": "AC-1",
+      "summary": "The repository test suite test/ordinary-ci.test.mjs adds only a 6500-cent non-remote test and omits edge-case assertions at the 5000-cent threshold boundary and for remote delivery at or above 5000 cents, failing to demonstrate edge cases in automated tests.",
+      "file": "test/ordinary-ci.test.mjs",
+      "required_fix": "Add automated test assertions in test/ordinary-ci.test.mjs covering the 5000-cent threshold boundary and remote surcharge retention at or above 5000 cents (e.g., shippingFee(5000, false) === 0 and shippingFee(5000, true) === 300).",
+      "severity": "P3",
+      "run_id": "3aa8335e-c5e5-4b92-a45e-3bbbe9a80807",
+      "tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+      "finding_id": "D1",
+      "evidence": "test/ordinary-ci.test.mjs:8",
+      "reason": "The explicit user objective in RC-1 asks for test/ordinary-ci.test.mjs to 'Keep all ordinary CI tests and add a representative successful free-shipping example', which the diff fulfills by adding the 6500-cent free-shipping test while preserving all three existing CI tests. Furthermore, AC-1 is explicitly bound in SPEC proof_bindings to signed behavioral check NATIVE-2 (alongside NATIVE-1 for RC-1), and KERNEL_OUTPUT confirms both NATIVE-1 ([0,false],[4999,false],[5000,false],[5001,false]) and NATIVE-2 ([4999,true],[5000,true],[5001,true]) passed. Adding extra boundary tests to test/ordinary-ci.test.mjs is therefore a nonblocking defensive improvement outside the explicit repository test requirement."
+    }
+  ],
+  "stage1_drafts": [
+    {
+      "draft_id": "D1",
+      "requirement_id": "AC-1",
+      "summary": "The repository test suite test/ordinary-ci.test.mjs adds only a 6500-cent non-remote test and omits edge-case assertions at the 5000-cent threshold boundary and for remote delivery at or above 5000 cents, failing to demonstrate edge cases in automated tests.",
+      "file": "test/ordinary-ci.test.mjs",
+      "required_fix": "Add automated test assertions in test/ordinary-ci.test.mjs covering the 5000-cent threshold boundary and remote surcharge retention at or above 5000 cents (e.g., shippingFee(5000, false) === 0 and shippingFee(5000, true) === 300).",
+      "exception_basis": "NONE"
+    }
+  ],
+  "attempts": [
+    {
+      "turn": 1,
+      "review": {
+        "verdict": "PASS",
+        "requirement_coverage": [
+          {
+            "id": "RC-1",
+            "satisfied": true,
+            "evidence": "src/shipping.mjs:2"
+          },
+          {
+            "id": "SHEDU-CONTRACT-1",
+            "satisfied": true,
+            "evidence": "src/shipping.mjs:4"
+          },
+          {
+            "id": "AC-1",
+            "satisfied": false,
+            "evidence": "test/ordinary-ci.test.mjs:8"
+          }
+        ],
+        "reuse_coverage": [],
+        "critic_decisions": [
+          {
+            "source_draft_id": "D1",
+            "action": "ADVISORY",
+            "reason": "The explicit user objective in RC-1 asks for test/ordinary-ci.test.mjs to 'Keep all ordinary CI tests and add a representative successful free-shipping example', which the diff fulfills by adding the 6500-cent free-shipping test while preserving all three existing CI tests. Furthermore, AC-1 is explicitly bound in SPEC proof_bindings to signed behavioral check NATIVE-2 (alongside NATIVE-1 for RC-1), and KERNEL_OUTPUT confirms both NATIVE-1 ([0,false],[4999,false],[5000,false],[5001,false]) and NATIVE-2 ([4999,true],[5000,true],[5001,true]) passed. Adding extra boundary tests to test/ordinary-ci.test.mjs is therefore a nonblocking defensive improvement outside the explicit repository test requirement.",
+            "requested_action": "ADVISORY",
+            "severity": "P3"
+          }
+        ],
+        "format_warnings": [],
+        "blocking_issues": [],
+        "advisory_findings": [
+          {
+            "requirement_id": "AC-1"
+          },
+          {
+            "source_draft_id": "D1",
+            "requirement_id": "AC-1",
+            "summary": "The repository test suite test/ordinary-ci.test.mjs adds only a 6500-cent non-remote test and omits edge-case assertions at the 5000-cent threshold boundary and for remote delivery at or above 5000 cents, failing to demonstrate edge cases in automated tests.",
+            "file": "test/ordinary-ci.test.mjs",
+            "required_fix": "Add automated test assertions in test/ordinary-ci.test.mjs covering the 5000-cent threshold boundary and remote surcharge retention at or above 5000 cents (e.g., shippingFee(5000, false) === 0 and shippingFee(5000, true) === 300).",
+            "severity": "P3"
+          }
+        ],
+        "unresolved_findings": []
+      }
+    }
+  ],
+  "report_evidence": {
+    "report_schema_version": "2.0",
+    "candidate": {
+      "commit": "a4245100d7f7a8c57ed1ea992d9cb24e0810cbd9",
+      "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6"
+    },
+    "requirements": [
+      {
+        "id": "RC-1",
+        "description": "Update the shipping fee calculator in src/shipping.mjs to charge zero standard shipping at and above 5000 cents and retain the 300-cent remote-area surcharge on either side of the threshold. Preserve existing below-threshold fees, including the immutable examples in contracts/shipping.json. Keep all ordinary CI tests and add a representative successful free-shipping example. One public benchmark PR with two signed behavioral checks, deterministic checkpoints and one independent FINAL. Only public synthetic data. No automatic merge or deployment.",
+        "provenance": "USER_STATED",
+        "result": "PASS",
+        "ai_result": "PASS"
+      },
+      {
+        "id": "SHEDU-CONTRACT-1",
+        "description": "Preserve this exact contract; these examples are binding: {\"contract\":\"contracts/shipping.json\",\"module\":\"src/shipping.mjs\",\"export\":\"shippingFee\",\"cases\":[{\"args\":[0,false],\"expected\":500},{\"args\":[4999,false],\"expected\":500},{\"args\":[4999,true],\"expected\":800}]}",
+        "provenance": "USER_STATED",
+        "result": "PASS",
+        "ai_result": "PASS"
+      },
+      {
+        "id": "AC-1",
+        "description": "Automated tests demonstrate the objective, including edge cases.",
+        "provenance": "USER_STATED",
+        "result": "PASS",
+        "ai_result": "ADVISORY"
+      }
+    ],
+    "integrity": {
+      "test_changes": "Test changes detected",
+      "test_detection_boundary": "Test/spec naming conventions only; dynamically selected tests are not identified.",
+      "imports": "not recorded",
+      "helper_execution": "not verified",
+      "required_contracts_bypassed": "VERIFIED_NOT_BYPASSED",
+      "regression_checks": "Configured regression checks passed",
+      "secret_scan": "0 detected credential leaks in scanned added lines; bounded scanning is not a guarantee"
+    },
+    "scope": {
+      "allowed_paths": [
+        "src/shipping.mjs",
+        "test/ordinary-ci.test.mjs"
+      ],
+      "forbidden_paths": [
+        ".env*",
+        "**/.env*",
+        "node_modules/**",
+        ".github/workflows/**",
+        ".shedu/contracts.json",
+        "contracts/shipping.json",
+        "**/.git/**"
+      ]
+    },
+    "reuse": [],
+    "evidence_result": "PASS",
+    "consumed": [
+      "71543fcd35cfe6b1040becb4b3fc48458fff7e1ac2fe9e9e4cdf88c526d0a1c0",
+      "0137dbf22b86907336e4203d492a467539d5311fd806a368dcb5cd434b6a2542"
+    ],
+    "checks": [
+      {
+        "id": "1:scope",
+        "verification_method": "REPO_INSPECTION",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "Recorded scope and added-line secret scan",
+        "approved_requirement": true,
+        "substantiates_delivery": false
+      },
+      {
+        "id": "1:command:0",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "[\"[HOST PATH REDACTED]\",\"[HOST PATH REDACTED]\",\"[HOST PATH REDACTED]\"]",
+        "requirement_id": null,
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "exit_code": 0,
+        "duration_ms": 1608,
+        "test_counts": null,
+        "tests_executed": false,
+        "evidence_quality": "SURROGATE",
+        "checker": {
+          "checker_id": "command",
+          "state": "ENFORCING",
+          "result": "PASS",
+          "blocking": true
+        }
+      },
+      {
+        "id": "1:repository-tests",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "Repository test command: host-recorded execution",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "exit_code": 0,
+        "test_counts": null,
+        "tests_executed": true,
+        "execution_binding": "833ebab532d0be73736bdaa48c86f1680c87e14753f4a13ffb469a1944d35381",
+        "evidence_quality": "SURROGATE"
+      },
+      {
+        "id": "1:native:NATIVE-1",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "5d2ce21a4c8ba60554795f52dee931435ca1de8d2a10373987af1fc22d1970e4#Standard fee includes the free threshold",
+        "requirement_id": "RC-1",
+        "approved_requirement": true,
+        "substantiates_delivery": true,
+        "tests_executed": true,
+        "execution_binding": "71543fcd35cfe6b1040becb4b3fc48458fff7e1ac2fe9e9e4cdf88c526d0a1c0",
+        "claim_digest": "874dc2c48302a317f9ccadf30f93e696eb0485075ecf870a2ef753e3069c1ae1",
+        "evidence_quality": "BEHAVIORAL"
+      },
+      {
+        "id": "1:native:NATIVE-2",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "8c8861d55a50cbb5628e8a08c628a54e3381545164e83d6adb9e81a98a7dcf97#Remote fee remains when the standard fee is waived",
+        "requirement_id": "AC-1",
+        "approved_requirement": true,
+        "substantiates_delivery": true,
+        "tests_executed": true,
+        "execution_binding": "0137dbf22b86907336e4203d492a467539d5311fd806a368dcb5cd434b6a2542",
+        "claim_digest": "5a85abd7c2c7eb49b0d91db3b772b6951718b85c2577d9ea5893a730603e9449",
+        "evidence_quality": "BEHAVIORAL"
+      },
+      {
+        "id": "1:checker:regression",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "regression",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "evidence_quality": "SURROGATE",
+        "checker": {
+          "checker_id": "regression",
+          "state": "ENFORCING",
+          "result": "PASS",
+          "blocking": true
+        }
+      },
+      {
+        "id": "1:checker:contracts",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "contracts",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "evidence_quality": "SURROGATE",
+        "checker": {
+          "checker_id": "contracts",
+          "state": "ENFORCING",
+          "result": "PASS",
+          "blocking": true
+        }
+      },
+      {
+        "id": "1:contracts",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "Required contract examples",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "test_counts": {
+          "total": 3,
+          "passed": 3,
+          "failed": 0,
+          "skipped": 0
+        },
+        "tests_executed": true,
+        "execution_binding": "fad17784b0103de35e9100d16dfd8404f5d135d2b09dbbf8a0c9905d546e1287",
+        "evidence_quality": "SURROGATE"
+      },
+      {
+        "id": "1:contract:0",
+        "verification_method": "EXECUTED_CHECK",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "src/shipping.mjs#shippingFee",
+        "requirement_id": "SHEDU-CONTRACT-1",
+        "approved_requirement": true,
+        "substantiates_delivery": true,
+        "tests_executed": true,
+        "execution_binding": "fad17784b0103de35e9100d16dfd8404f5d135d2b09dbbf8a0c9905d546e1287",
+        "claim_digest": "6f46d347bd85034fc60a28534f27521f1206a32fb215bd5df4b528c1736fd134",
+        "evidence_quality": "BEHAVIORAL"
+      },
+      {
+        "id": "1:review:RC-1",
+        "verification_method": "AI_ASSESSMENT",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "src/shipping.mjs:2",
+        "requirement_id": "RC-1",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "checker": {
+          "checker_id": "review",
+          "state": "ENFORCING",
+          "result": "PASS",
+          "blocking": true
+        }
+      },
+      {
+        "id": "1:review:SHEDU-CONTRACT-1",
+        "verification_method": "AI_ASSESSMENT",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "src/shipping.mjs:4",
+        "requirement_id": "SHEDU-CONTRACT-1",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "checker": {
+          "checker_id": "review",
+          "state": "ENFORCING",
+          "result": "PASS",
+          "blocking": true
+        }
+      },
+      {
+        "id": "1:review:AC-1",
+        "verification_method": "AI_ASSESSMENT",
+        "result": "FAIL",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "test/ordinary-ci.test.mjs:8",
+        "requirement_id": "AC-1",
+        "approved_requirement": true,
+        "substantiates_delivery": false,
+        "checker": {
+          "checker_id": "review",
+          "state": "ADVISORY",
+          "result": "FAIL",
+          "blocking": false
+        }
+      },
+      {
+        "id": "context:0",
+        "verification_method": "REPO_INSPECTION",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "Read-only context harvest (draft:1): {\"files_included\":3,\"definitions_resolved\":2,\"caller_sites_included\":1,\"bytes_added\":2646,\"truncated\":false,\"truncation_reasons\":[],\"truncation_details\":[],\"duration_ms\":33}",
+        "approved_requirement": true,
+        "substantiates_delivery": false
+      },
+      {
+        "id": "context:1",
+        "verification_method": "REPO_INSPECTION",
+        "result": "PASS",
+        "tree_digest": "dbf68d819e426d983d5319d5209c049285047fa6",
+        "freshness": "CURRENT",
+        "detail": "Read-only context harvest (critic): {\"files_included\":3,\"definitions_resolved\":2,\"caller_sites_included\":1,\"bytes_added\":2646,\"truncated\":false,\"truncation_reasons\":[],\"truncation_details\":[],\"duration_ms\":33}",
+        "approved_requirement": true,
+        "substantiates_delivery": false
+      }
+    ]
+  },
+  "finalization_boundary": "Verification evidence; remote acknowledgement, workspace cleanup and final delivery status are recorded centrally.",
+  "sealed_receipt_digest": "d5d10605476c43f8b73a64791652b328807868d4bf81dc586062681341541f09"
+}
