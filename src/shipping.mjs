@@ -1,3 +1,4 @@
 export function shippingFee(subtotalCents, remote = false) {
-  return 500 + (remote ? 300 : 0)
+  const standard = subtotalCents > 5000 ? 0 : 500
+  return standard + (remote ? 300 : 0)
 }
