@@ -1,0 +1,17 @@
+{
+  "id": "06",
+  "mode": "Verify",
+  "required": "VERIFIED",
+  "verdict": "VERIFIED",
+  "preview": false,
+  "terminal": "ready_pr",
+  "allowed": true,
+  "satisfied": true,
+  "blocking": false,
+  "merge_allowed": false,
+  "auto_merge_allowed": false,
+  "promotion_allowed": false,
+  "base_commit": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+  "candidate_commit": "cdfeea9e3b9abba0eee33333d429841187ae59f5",
+  "candidate_tree": "dbf68d819e426d983d5319d5209c049285047fa6"
+}

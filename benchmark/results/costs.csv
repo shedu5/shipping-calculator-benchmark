@@ -1,10 +1,11 @@
-case,ci_usd,deterministic_usd,independent_review_usd,inference_spent_to_date_usd,status
-01,0.000000,0.000000,N/A,0.000000,preflight measured
-02,0.000000,0.000000,N/A,0.000000,preflight measured
-03,0.000000,0.000000,N/A,0.000000,preflight measured
-04,0.000000,0.000000,N/A,0.000000,preflight measured
-04b,0.000000,0.000000,N/A,0.000000,preflight measured
-05,pending,pending,N/A,0.000000,pending approval
-06,pending,pending,pending,0.000000,pending approval
-07,0.000000,0.000000,N/A,0.000000,"preflight measured, hosted checkpoint pending"
-08,0.000000,N/A,N/A,0.000000,"EXEMPT by exact Git diff, no verification run"
+id,scope,deterministic_usd,model_calls,review_bound_usd,settled_usd,outstanding_usd,fee_cents
+01,CHECKPOINT,0,0,0,0,0,0
+02,DEPLOYED_PREFLIGHT,0,0,N/A,0,0,0
+03,DEPLOYED_PREFLIGHT,0,0,N/A,0,0,0
+04,DEPLOYED_PREFLIGHT,0,0,N/A,0,0,0
+04b,CHECKPOINT,0,0,0,0,0,0
+05a,CHECKPOINT,0,0,0,0,0,0
+05b,CHECKPOINT,0,0,0,0,0,0
+06,FINAL,0,2,3.122832,0.086864,0,0
+07,CHECKPOINT,0,0,0,0,0,0
+08,POLICY,0,0,N/A,0,0,0

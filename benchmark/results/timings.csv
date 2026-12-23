@@ -1,10 +1,11 @@
-case,ordinary_ci_ms,deployed_candidate_preflight_ms,hosted_ms,status
-01,240.257,1504.971,N/A,preflight measured
-02,242.81,1501.263,N/A,preflight measured
-03,267.741,1517.334,N/A,preflight measured
-04,276.753,1518.93,N/A,preflight measured
-04b,241.427,1623.998,N/A,preflight measured
-05,pending,pending,pending,pending approval
-06,pending,pending,pending,pending approval
-07,258.252,1786.316,pending,"preflight measured, hosted checkpoint pending"
-08,255.139,N/A,N/A,"EXEMPT by exact Git diff, no verification run"
+id,ci_ms,candidate_preflight_ms,receipt_ms,submit_to_status_ms,scope
+01,306.475,1624.85,1949,12572,CHECKPOINT
+02,270.568,1669.593,N/A,N/A,DEPLOYED_PREFLIGHT
+03,263.268,1515.666,N/A,N/A,DEPLOYED_PREFLIGHT
+04,266.311,1598.582,N/A,N/A,DEPLOYED_PREFLIGHT
+04b,250.431,1724.716,1995,10908,CHECKPOINT
+05a,249.6,1622.164,2007,11988,CHECKPOINT
+05b,226.595,1873.999,1955,15953,CHECKPOINT
+06,N/A,N/A,29764,45253,FINAL
+07,258.569,1678.644,1830,9750,CHECKPOINT
+08,244.16,N/A,N/A,N/A,POLICY

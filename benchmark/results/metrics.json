@@ -1,0 +1,42 @@
+{
+  "release": "533e1059d4a7c5334d8083bbfea7cf0f32e75f3d",
+  "image": "sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f",
+  "ciEscapes": 5,
+  "heldBeforeSubmission": 5,
+  "negativeHostedBlocks": 2,
+  "ordinaryNegative": {
+    "n": 5,
+    "medianMs": 266.311,
+    "maxMs": 306.475
+  },
+  "candidateNegative": {
+    "n": 5,
+    "medianMs": 1624.85,
+    "maxMs": 1724.716
+  },
+  "originalFour": {
+    "n": 4,
+    "medianMs": 1611.716,
+    "maxMs": 1669.593
+  },
+  "baselinePrepMs": [
+    2356.259,
+    2296.965,
+    2209.484
+  ],
+  "checkpointReceipt": {
+    "n": 5,
+    "medianMs": 1955,
+    "maxMs": 2007
+  },
+  "checkpointWall": {
+    "n": 5,
+    "medianMs": 11988,
+    "maxMs": 15953
+  },
+  "completedClosures": 5,
+  "hostedExecutions": 6,
+  "settledUSD": 0.086864,
+  "capUSD": 5,
+  "unusedUSD": 4.913136
+}

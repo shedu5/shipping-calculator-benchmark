@@ -6,4 +6,6 @@ base CI exit 0 named 3 missing or skipped 0 oracles FAIL FAIL
 04b CI exit 0 named 0 missing or skipped 3 oracles PASS PASS
 07 CI exit 0 named 4 missing or skipped 0 oracles PASS PASS
 08 CI passed, docs-only path confirmed, no policy verdict replayed
-PASS fixed examples, named outcomes, paths and tree IDs. Offline replay only.
+05a CI exit 0 named 4 missing or skipped 0 oracles PASS FAIL
+05b CI exit 0 named 4 missing or skipped 0 oracles PASS PASS
+PASS fixed and build examples, named outcomes, paths and tree IDs. Offline replay only.

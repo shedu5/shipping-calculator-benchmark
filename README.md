@@ -1,5 +1,7 @@
 # Shipping calculator benchmark
 
+[Read the eight-scenario results and replay the comparison](benchmark/README.md)
+
 This is a synthetic JavaScript fixture for paired evaluation of ordinary CI and independent verification. The starting tree implements the old tariff. See [the requested change](SPEC.md) and [preregistered method](BENCHMARK_PROTOCOL.md).
 
 Use Node.js 24 and Git. Do not install packages. In a fresh, disposable checkout of the base, run one fixed scenario at a time.

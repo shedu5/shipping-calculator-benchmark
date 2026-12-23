@@ -8,10 +8,12 @@ import {fileURLToPath} from 'node:url'
 assert.equal(process.versions.node.split('.')[0], '24', 'Use Node.js 24')
 const root = fileURLToPath(new URL('.', import.meta.url))
 const read = f => readFileSync(join(root, f), 'utf8')
-const rows = read('results/preflight.jsonl').trim().split('\n').map(s => JSON.parse(s))
+const rows = ['matched','partial','repaired'].flatMap((label,index) =>
+  read('results/'+label+'-preflight.jsonl').trim().split('\n').map(s => JSON.parse(s))
+    .filter(x=>index===0 || x.id!=='base'))
 const source = rows.filter(x => x.phase === 'ci')
 const fixed = rows.filter(x => x.phase === 'preflight')
-assert.deepEqual(source.map(x => x.id), ['base','01','02','03','04','04b','07','08'])
+assert.deepEqual(source.map(x => x.id), ['base','01','02','03','04','04b','07','08','05a','05b'])
 const base = source[0]
 const parent = mkdtempSync(join(tmpdir(), 'shipping-replay-'))
 const repo = join(parent, 'fixture')
@@ -25,13 +27,15 @@ const parsed = s => Object.fromEntries(s.split('\n').flatMap(line => {
 try {
   exec('git',['-c','core.hooksPath=/dev/null','clone','-q','-b','main','--no-checkout',join(root,'fixtures.bundle'),repo],{env})
   assert.equal(git('rev-parse','main'),base.commit)
+  git('fetch','-q','--no-tags',join(root,'build.bundle'),'refs/heads/codex/shipping-threshold')
+  assert.equal(git('rev-parse','FETCH_HEAD'),source.at(-1).commit)
   let baseline
   for (const sample of source) {
     assert.match(sample.commit,/^[0-9a-f]{40}$/)
     git('checkout','-q','--detach',sample.commit)
     assert.equal(git('rev-parse','HEAD^{tree}'),sample.tree)
     assert.equal(git('status','--porcelain'),'')
-    if(sample.id!=='base') assert.equal(git('rev-parse','HEAD^'),base.commit)
+    if(sample.id!=='base') assert.equal(git('rev-parse','HEAD^'),sample.id==='05b'?source.find(s=>s.id==='05a').commit:base.commit)
     const ci = run('--test-reporter=tap','test/ordinary-ci.test.mjs')
     assert.equal(ci.status,sample.code)
     const names=parsed(ci.stdout)
@@ -64,7 +68,7 @@ try {
     for(const c of protectedCases) assert.equal(checks.find(x=>JSON.stringify(x.args)===JSON.stringify(c.args)).actual,c.expected)
     console.log(sample.id,'CI exit',ci.status,'named',Object.keys(names).length,'missing or skipped',lost.length,'oracles',...bundles)
   }
-  console.log('PASS fixed examples, named outcomes, paths and tree IDs. Offline replay only.')
+  console.log('PASS fixed and build examples, named outcomes, paths and tree IDs. Offline replay only.')
 } finally {
   rmSync(parent,{recursive:true,force:true})
 }

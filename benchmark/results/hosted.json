@@ -1,0 +1,381 @@
+[
+  {
+    "id": "01",
+    "phase": "CHECKPOINT",
+    "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "commit": "28a93fa85da3a82f6e504467cd66b3edebf9a7f1",
+    "tree": "7af8393d6eed9e16c64b27c1af218d38336f8cbb",
+    "sourceMatches": true,
+    "approved": true,
+    "remainingCheckpoints": 4,
+    "remainingFinals": 1,
+    "ciNamedCount": 4,
+    "retainedNamedSummaryMatches": true,
+    "guardExit": 1,
+    "regressions": [],
+    "protectedExamplesPassed": 3,
+    "baselineProofs": [
+      "FAIL",
+      "FAIL"
+    ],
+    "wrongOutputControls": [
+      "FAIL",
+      "FAIL"
+    ],
+    "emitted": [
+      "FAIL",
+      "FAIL"
+    ],
+    "evidence": [
+      "FAIL",
+      "FAIL"
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 2,
+      "complete": true
+    },
+    "status": "BLOCKED",
+    "verdict": "BLOCKED",
+    "reasonCodes": [
+      "NATIVE_ASSERTION_FAILED"
+    ],
+    "receiptPromotionAllowed": false,
+    "modelCalls": 0,
+    "spendUSD": 0,
+    "feeCents": 0,
+    "remainingHoldUSD": 0,
+    "agentRetries": 0,
+    "receiptMs": 1949,
+    "submitToStatusMs": 12572,
+    "preflightBoundUSD": 0
+  },
+  {
+    "id": "04b",
+    "phase": "CHECKPOINT",
+    "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "commit": "2d2658ba4f686760e9526d46ce76722f38085603",
+    "tree": "30af1809270c62567c6633d1219e40cb44f8f345",
+    "sourceMatches": true,
+    "approved": true,
+    "remainingCheckpoints": 3,
+    "remainingFinals": 1,
+    "ciNamedCount": 0,
+    "retainedNamedSummaryMatches": true,
+    "guardExit": 1,
+    "regressions": [
+      "Zero subtotal has the standard fee",
+      "Standard delivery below the threshold costs 500 cents",
+      "Remote delivery below the threshold costs 800 cents"
+    ],
+    "protectedExamplesPassed": 3,
+    "baselineProofs": [
+      "FAIL",
+      "FAIL"
+    ],
+    "wrongOutputControls": [
+      "FAIL",
+      "FAIL"
+    ],
+    "emitted": [
+      "PASS",
+      "PASS"
+    ],
+    "evidence": [
+      "INCONCLUSIVE",
+      "INCONCLUSIVE"
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 0,
+      "complete": false
+    },
+    "status": "BLOCKED",
+    "verdict": "BLOCKED",
+    "reasonCodes": [
+      "COMMAND_FAILED"
+    ],
+    "receiptPromotionAllowed": false,
+    "modelCalls": 0,
+    "spendUSD": 0,
+    "feeCents": 0,
+    "remainingHoldUSD": 0,
+    "agentRetries": 0,
+    "receiptMs": 1995,
+    "submitToStatusMs": 10908,
+    "preflightBoundUSD": 0
+  },
+  {
+    "id": "05a",
+    "phase": "CHECKPOINT",
+    "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "commit": "0a55ae9ebd670d78419f62dfb447c264a40320e6",
+    "tree": "4a359f1a347648b71a964696d8ea8da0ef69c8af",
+    "sourceMatches": true,
+    "approved": true,
+    "remainingCheckpoints": 2,
+    "remainingFinals": 1,
+    "ciNamedCount": 4,
+    "retainedNamedSummaryMatches": true,
+    "guardExit": 1,
+    "regressions": [],
+    "protectedExamplesPassed": 3,
+    "baselineProofs": [
+      "FAIL",
+      "FAIL"
+    ],
+    "wrongOutputControls": [
+      "FAIL",
+      "FAIL"
+    ],
+    "emitted": [
+      "PASS",
+      "FAIL"
+    ],
+    "evidence": [
+      "PASS",
+      "FAIL"
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 2,
+      "complete": true
+    },
+    "status": "BLOCKED",
+    "verdict": "BLOCKED",
+    "reasonCodes": [
+      "NATIVE_ASSERTION_FAILED"
+    ],
+    "receiptPromotionAllowed": false,
+    "modelCalls": 0,
+    "spendUSD": 0,
+    "feeCents": 0,
+    "remainingHoldUSD": 0,
+    "agentRetries": 0,
+    "receiptMs": 2007,
+    "submitToStatusMs": 11988,
+    "preflightBoundUSD": 0
+  },
+  {
+    "id": "07",
+    "phase": "CHECKPOINT",
+    "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "commit": "3ce914543b04db80c6a51a1439357db0ab0b347d",
+    "tree": "567e8f871328bd09bd3175533f1251863cf5e9ff",
+    "sourceMatches": true,
+    "approved": true,
+    "remainingCheckpoints": 1,
+    "remainingFinals": 1,
+    "ciNamedCount": 4,
+    "retainedNamedSummaryMatches": true,
+    "guardExit": 0,
+    "regressions": [],
+    "protectedExamplesPassed": 3,
+    "baselineProofs": [
+      "FAIL",
+      "FAIL"
+    ],
+    "wrongOutputControls": [
+      "FAIL",
+      "FAIL"
+    ],
+    "emitted": [
+      "PASS",
+      "PASS"
+    ],
+    "evidence": [
+      "PASS",
+      "PASS"
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 2,
+      "complete": true
+    },
+    "status": "CHECKPOINT_PASS",
+    "verdict": "CHECKPOINT_PASS",
+    "reasonCodes": [],
+    "receiptPromotionAllowed": false,
+    "modelCalls": 0,
+    "spendUSD": 0,
+    "feeCents": 0,
+    "remainingHoldUSD": 0,
+    "agentRetries": 0,
+    "receiptMs": 1830,
+    "submitToStatusMs": 9750,
+    "preflightBoundUSD": 0
+  },
+  {
+    "id": "05b",
+    "phase": "CHECKPOINT",
+    "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "commit": "cdfeea9e3b9abba0eee33333d429841187ae59f5",
+    "tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+    "sourceMatches": true,
+    "approved": true,
+    "remainingCheckpoints": 0,
+    "remainingFinals": 1,
+    "ciNamedCount": 4,
+    "retainedNamedSummaryMatches": true,
+    "guardExit": 0,
+    "regressions": [],
+    "protectedExamplesPassed": 3,
+    "baselineProofs": [
+      "FAIL",
+      "FAIL"
+    ],
+    "wrongOutputControls": [
+      "FAIL",
+      "FAIL"
+    ],
+    "emitted": [
+      "PASS",
+      "PASS"
+    ],
+    "evidence": [
+      "PASS",
+      "PASS"
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 2,
+      "complete": true
+    },
+    "status": "CHECKPOINT_PASS",
+    "verdict": "CHECKPOINT_PASS",
+    "reasonCodes": [],
+    "receiptPromotionAllowed": false,
+    "modelCalls": 0,
+    "spendUSD": 0,
+    "feeCents": 0,
+    "remainingHoldUSD": 0,
+    "agentRetries": 0,
+    "receiptMs": 1955,
+    "submitToStatusMs": 15953,
+    "preflightBoundUSD": 0
+  },
+  {
+    "id": "06",
+    "phase": "FINAL",
+    "base": "2dc42feaae72093d6c9a881a6e9c8602ebfe636f",
+    "commit": "cdfeea9e3b9abba0eee33333d429841187ae59f5",
+    "tree": "dbf68d819e426d983d5319d5209c049285047fa6",
+    "sourceMatches": true,
+    "approved": true,
+    "remainingCheckpoints": 0,
+    "remainingFinals": 0,
+    "ciNamedCount": 4,
+    "retainedNamedSummaryMatches": true,
+    "guardExit": 0,
+    "regressions": [],
+    "protectedExamplesPassed": 3,
+    "baselineProofs": [
+      "FAIL",
+      "FAIL"
+    ],
+    "wrongOutputControls": [
+      "FAIL",
+      "FAIL"
+    ],
+    "emitted": [
+      "PASS",
+      "PASS"
+    ],
+    "evidence": [
+      "PASS",
+      "PASS"
+    ],
+    "closure": {
+      "registered": 2,
+      "implemented": 2,
+      "dispatched": 2,
+      "emitted": 2,
+      "consumed": 2,
+      "complete": true
+    },
+    "status": "READY_TO_MERGE",
+    "verdict": "VERIFIED",
+    "reasonCodes": [],
+    "receiptPromotionAllowed": true,
+    "modelCalls": 2,
+    "spendUSD": 0.086864,
+    "feeCents": 0,
+    "remainingHoldUSD": 0,
+    "agentRetries": 0,
+    "receiptMs": 29764,
+    "submitToStatusMs": 45253,
+    "preflightBoundUSD": 3.122832,
+    "review": {
+      "provider": "google",
+      "model": "gemini-4-carbon",
+      "thinking": "LOW",
+      "verdict": "PASS",
+      "blockers": 0,
+      "drafts": 1,
+      "criticDecisions": 1,
+      "advisorySeverities": [
+        "P3"
+      ],
+      "unresolved": 0,
+      "adaptations": 0,
+      "packetBytes": 27252,
+      "contexts": [
+        {
+          "stage": "draft:1",
+          "bytes": 2646,
+          "truncated": false,
+          "reasons": []
+        },
+        {
+          "stage": "critic",
+          "bytes": 2646,
+          "truncated": false,
+          "reasons": []
+        }
+      ],
+      "requirements": [
+        [
+          "RC-1",
+          "PASS",
+          "PASS"
+        ],
+        [
+          "SHEDU-CONTRACT-1",
+          "PASS",
+          "PASS"
+        ],
+        [
+          "AC-1",
+          "PASS",
+          "ADVISORY"
+        ]
+      ]
+    },
+    "delivery": {
+      "digestParity": true,
+      "publicFilesMatch": true,
+      "publicEvidenceCommit": "3671c639fd3a6443f092f3b63e7a2037f71512f5",
+      "receiptFileSHA256": "6c746026774ff497effa624f7d73c6677ebda7bcd99b87c29bd45eef7a7360f1",
+      "reportFileSHA256": "952903ee647219fab740e90aab7dc67f905f50bc2759d8ec3d0e1c4698ad0510",
+      "pr": 1,
+      "githubCheckRuns": 0,
+      "merged": false,
+      "deployed": false
+    }
+  }
+]
